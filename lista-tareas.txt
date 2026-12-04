@@ -1,0 +1,4 @@
+- terminar el analisis de matriz de conformacion de credito grupal
+- documentar el modelo de intrames
+- me falta ejecutar el modelo de indice de madurez
+- sacar la basura
